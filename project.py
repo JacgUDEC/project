@@ -58,7 +58,7 @@ def createply(path, plyname="new_playlist", slow=False): #Sorry for the mess
             text.write(f"{os.path.abspath(song)}\n")
             safe_print(os.path.basename(song))
             if slow:
-                sleep(0.01) 
+                sleep(0.1) 
     
     return "\nAll done!"
 
